@@ -1,0 +1,27 @@
+[submodule "core"]
+	path = core
+	url = git@github.com:UiloOrg/agent-rules-core.git
+[submodule "testing"]
+	path = testing
+	url = git@github.com:UiloOrg/agent-rules-testing.git
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:UiloOrg/agent-rules-frontend.git
+[submodule "security"]
+	path = security
+	url = git@github.com:UiloOrg/agent-rules-security.git
+[submodule "identity"]
+	path = identity
+	url = git@github.com:UiloOrg/agent-rules-identity.git
+[submodule "release"]
+	path = release
+	url = git@github.com:UiloOrg/agent-rules-release.git
+[submodule "desktop"]
+	path = desktop
+	url = git@github.com:UiloOrg/agent-rules-desktop.git
+[submodule "api"]
+	path = api
+	url = git@github.com:UiloOrg/agent-rules-api.git
+[submodule "workspace"]
+	path = workspace
+	url = git@github.com:UiloOrg/agent-rules-workspace.git
