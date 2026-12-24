@@ -8,7 +8,7 @@
     "node": ">=24"
   },
   "scripts": {
-    "test:rules": "uilo-rules check --only rules"
+    "test:rules": "uilo-agents-md check --only rules"
   },
   "repository": {
     "type": "git",
@@ -16,6 +16,6 @@
   },
   "devDependencies": {
     "@uilo/config": "^0.2.21",
-    "@uilo/cli-rules": "^0.4.0"
+    "@uilo/cli-agents-md": "^0.4.3"
   }
 }

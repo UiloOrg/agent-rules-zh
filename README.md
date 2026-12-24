@@ -1,8 +1,11 @@
-# Agent Rules（中文公开源）
+# Agent Rules（中文公开主仓）
 
 [English](https://github.com/UiloOrg/agent-rules) | 简体中文
 
-面向 AI 编码代理的开放工程规则，按主题拆分为 9 个子仓。本仓是中文公开源与唯一规则编辑源，同时面向国内用户与项目接入；英文公开版本由同步流程生成并维护在 [UiloOrg/agent-rules](https://github.com/UiloOrg/agent-rules)。
+面向 AI 编码代理的开放工程规则，按主题拆分为 9 个子仓。本仓是中文公开主仓与中文协作入口，接受中文 Issue/PR；任何公开规则变更都必须同步提交其他语言仓的配对 PR（当前为英文仓）并配对评审，英文公开版本维护在 [UiloOrg/agent-rules](https://github.com/UiloOrg/agent-rules)。
+
+- AGENTS.md Builder 文档站：[中文](https://uiloorg.github.io/cli/zh-CN/guide/agents-md/) · [English](https://uiloorg.github.io/cli/guide/agents-md/)
+- 工具参考：[`uilo-agents-md`](https://uiloorg.github.io/cli/zh-CN/cli/cli-agents-md)
 
 ## 主题
 
@@ -33,7 +36,38 @@ git submodule update --init --recursive
 git submodule add git@github.com:UiloOrg/agent-rules-core-zh.git docs/agents/core
 ```
 
-规则构建器按 frontmatter `description` 判断读取哪些文档并生成项目入口规则；项目差异放 `docs/agents.custom/`（与公开规则同文件名、同文档 ID），仓库独立规则放 `docs/agents.project/`，不要直接改公开规则文件。
+## 接入 AGENTS.md Builder
+
+`uilo-agents-md`（**AGENTS.md Builder**）是 `AGENTS.md` / `CLAUDE.md` 构建器：读取分层规则源，按 inline、必读门禁与下沉按需索引规则化输出入口文档，并提供只读校验。
+
+安装 AGENTS.md Builder CLI：
+
+```bash
+pnpm add -D @uilo/cli-agents-md @uilo/config
+```
+
+在仓库根创建 `uilo.config.ts`（省略 `sources` 时使用默认源，其中已包含 `docs/agents/**/*.md`）：
+
+```ts
+import { defineUiloConfig } from '@uilo/config/docs';
+
+export default defineUiloConfig({
+  rules: {
+    always: [],
+  },
+});
+```
+
+生成入口规则并校验：
+
+```bash
+pnpm exec uilo-agents-md build
+pnpm exec uilo-agents-md check
+```
+
+`build` 默认生成 `AGENTS.md`，可在 `rules.outputs` 同时配置 `CLAUDE.md`；生成物按约定加入 `.gitignore`，不要手改。完整配置、默认源与 CI 用法见[规则文档站](https://uiloorg.github.io/cli/zh-CN/guide/agents-md/)。
+
+AGENTS.md Builder 按 frontmatter `description` 判断读取哪些文档并生成项目入口规则；项目差异放 `docs/agents.custom/`（与公开规则同文件名、同文档 ID），仓库独立规则放 `docs/agents.project/`，不要直接改公开规则文件。
 
 ## 规则格式
 
