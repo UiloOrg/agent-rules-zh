@@ -1,6 +1,6 @@
 {
-  "name": "agent-rules",
-  "version": "0.2.0",
+  "name": "agent-rules-zh",
+  "version": "1.0.0",
   "private": true,
   "description": "Open engineering rules for AI coding agents, organized by theme.",
   "packageManager": "pnpm@9.15.0",
@@ -12,10 +12,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/UiloOrg/agent-rules.git"
+    "url": "https://github.com/UiloOrg/agent-rules-zh"
   },
   "devDependencies": {
-    "@uilo/config": "^0.2.21",
-    "@uilo/cli-agents-md": "^0.4.3"
+    "@uilo/config": "^1.0.0",
+    "@uilo/cli-agents-md": "^1.0.0"
   }
 }

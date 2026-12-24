@@ -1,40 +1,37 @@
 # Agent Rules（中文公开主仓）
 
-[English](https://github.com/UiloOrg/agent-rules) | 简体中文
+面向 AI 编码代理的开放工程规则，当前公开 5 个已验证主题。本仓是中文公开主仓与中文协作入口，接受中文 Issue / PR；英文公开版本需完成全文翻译、配对评审与脱敏后再开放。
 
-面向 AI 编码代理的开放工程规则，按主题拆分为 9 个子仓。本仓是中文公开主仓与中文协作入口，接受中文 Issue/PR；任何公开规则变更都必须同步提交其他语言仓的配对 PR（当前为英文仓）并配对评审，英文公开版本维护在 [UiloOrg/agent-rules](https://github.com/UiloOrg/agent-rules)。
-
-- AGENTS.md Builder 文档站：[中文](https://uiloorg.github.io/cli/zh-CN/guide/agents-md/) · [English](https://uiloorg.github.io/cli/guide/agents-md/)
+- AGENTS.md Builder 文档站：[中文](https://uiloorg.github.io/cli/zh-CN/guide/agents-md/)
 - 工具参考：[`uilo-agents-md`](https://uiloorg.github.io/cli/zh-CN/cli/cli-agents-md)
+- 贡献流程：[CONTRIBUTING.md](CONTRIBUTING.md) · 安全披露：[SECURITY.md](SECURITY.md) · 行为准则：[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
 ## 主题
 
 | 主题 | 中文仓库 | 范围 |
 | --- | --- | --- |
-| core | `agent-rules-core-zh` | 架构与仓库边界、代码与函数规范、版本与兼容、配置、规则体系与维护 |
-| testing | `agent-rules-testing-zh` | 测试框架、测试环境与纪律、覆盖率、发布前必测 |
-| frontend | `agent-rules-frontend-zh` | 样式、组件、文档与示例、国际化、页面、浮层、移动端、状态与骨架屏 |
-| security | `agent-rules-security-zh` | 安全基线、签名、凭据与密钥、数据与隐私 |
-| identity | `agent-rules-identity-zh` | 身份权限、应用与账号生命周期 |
-| release | `agent-rules-release-zh` | 发布与更新、运维与发布 |
-| desktop | `agent-rules-desktop-zh` | 桌面壳单实例、深链、窗口、通知、自启与多显示器 |
-| api | `agent-rules-api-zh` | API 契约客户端、OpenAPI 生成与兼容 |
-| workspace | `agent-rules-workspace-zh` | 批处理与子代理并发协作 |
+| core | https://github.com/UiloOrg/agent-rules-core-zh | 架构与仓库边界、代码与函数规范、版本与兼容、配置、规则体系与维护 |
+| testing | https://github.com/UiloOrg/agent-rules-testing-zh | 测试框架、测试环境与纪律、覆盖率、发布前必测 |
+| frontend | https://github.com/UiloOrg/agent-rules-frontend-zh | 样式、组件、文档与示例、国际化、页面、浮层、移动端、状态与骨架屏 |
+| release | https://github.com/UiloOrg/agent-rules-release-zh | 发布与更新、运维与发布 |
+| workspace | https://github.com/UiloOrg/agent-rules-workspace-zh | 批处理与子代理并发协作 |
 
 ## 安装
 
-挂载父仓与全部主题：
+挂载父仓与全部公开主题：
 
 ```bash
-git submodule add git@github.com:UiloOrg/agent-rules-zh.git docs/agents
+git submodule add https://github.com/UiloOrg/agent-rules-zh.git docs/agents
 git submodule update --init --recursive
 ```
 
 只挂载某个主题：
 
 ```bash
-git submodule add git@github.com:UiloOrg/agent-rules-core-zh.git docs/agents/core
+git submodule add https://github.com/UiloOrg/agent-rules-core-zh.git docs/agents/core
 ```
+
+同一 workspace 只挂载一种语言版本；不要同时挂载中文仓与未来的英文仓，避免同 ID 重复索引。
 
 ## 接入 AGENTS.md Builder
 
@@ -74,7 +71,10 @@ AGENTS.md Builder 按 frontmatter `description` 判断读取哪些文档并生�
 - frontmatter 只使用 `name`（kebab-case）与 `description`（做什么 + 何时使用）。
 - 规则文件保持单一主题、单文件 25 KB 以内。
 - 公开规则不包含凭据、内部基础设施、私有配额或未发布产品参数。
+- 外部提交使用 `git commit -s`（DCO 1.1）；所有公开规则变更须同步提交全部已支持语言公开仓的配对 PR。
 
 ## 许可证
 
-规则文档与 README 使用 CC BY 4.0；脚本与代码使用 MIT。详见本仓 `LICENSE`、`LICENSE-CODE` 与 `CONTRIBUTING.md`。
+- 规则文档与 README：CC BY 4.0，见 [LICENSE](LICENSE)。
+- 脚本与配置：MIT，见 [LICENSE-CODE](LICENSE-CODE)。
+- TASL 归属：UiloOrg contributors，https://github.com/UiloOrg/agent-rules-zh
