@@ -1,27 +1,27 @@
 [submodule "core"]
 	path = core
-	url = git@github.com:UiloOrg/agent-rules-core.git
+	url = git@github.com:UiloOrg/agent-rules-core-zh.git
 [submodule "testing"]
 	path = testing
-	url = git@github.com:UiloOrg/agent-rules-testing.git
+	url = git@github.com:UiloOrg/agent-rules-testing-zh.git
 [submodule "frontend"]
 	path = frontend
-	url = git@github.com:UiloOrg/agent-rules-frontend.git
+	url = git@github.com:UiloOrg/agent-rules-frontend-zh.git
 [submodule "security"]
 	path = security
-	url = git@github.com:UiloOrg/agent-rules-security.git
+	url = git@github.com:UiloOrg/agent-rules-security-zh.git
 [submodule "identity"]
 	path = identity
-	url = git@github.com:UiloOrg/agent-rules-identity.git
+	url = git@github.com:UiloOrg/agent-rules-identity-zh.git
 [submodule "release"]
 	path = release
-	url = git@github.com:UiloOrg/agent-rules-release.git
+	url = git@github.com:UiloOrg/agent-rules-release-zh.git
 [submodule "desktop"]
 	path = desktop
-	url = git@github.com:UiloOrg/agent-rules-desktop.git
+	url = git@github.com:UiloOrg/agent-rules-desktop-zh.git
 [submodule "api"]
 	path = api
-	url = git@github.com:UiloOrg/agent-rules-api.git
+	url = git@github.com:UiloOrg/agent-rules-api-zh.git
 [submodule "workspace"]
 	path = workspace
-	url = git@github.com:UiloOrg/agent-rules-workspace.git
+	url = git@github.com:UiloOrg/agent-rules-workspace-zh.git
