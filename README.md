@@ -1,6 +1,6 @@
 # Agent Rules（中文公开主仓）
 
-面向 AI 编码代理的开放工程规则，当前公开 5 个已验证主题。本仓是中文公开主仓与中文协作入口，接受中文 Issue / PR；英文公开版本需完成全文翻译、配对评审与脱敏后再开放。
+面向 AI 编码代理的开放工程规则，当前公开 6 个已验证主题。本仓是中文公开主仓与中文协作入口，接受中文 Issue / PR；英文公开版本需完成全文翻译、配对评审与脱敏后再开放。
 
 - AGENTS.md Builder 文档站：[中文](https://uiloorg.github.io/cli/zh-CN/guide/agents-md/)
 - 工具参考：[`uilo-agents-md`](https://uiloorg.github.io/cli/zh-CN/cli/cli-agents-md)
@@ -15,6 +15,7 @@
 | frontend | https://github.com/UiloOrg/agent-rules-frontend-zh | 样式、组件、文档与示例、国际化、页面、浮层、移动端、状态与骨架屏 |
 | release | https://github.com/UiloOrg/agent-rules-release-zh | 发布与更新、运维与发布 |
 | workspace | https://github.com/UiloOrg/agent-rules-workspace-zh | 批处理与子代理并发协作 |
+| security | https://github.com/UiloOrg/agent-rules-security-zh | 安全基线、安全与签名、凭据与密钥、数据与隐私 |
 
 ## 安装
 

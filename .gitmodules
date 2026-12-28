@@ -13,3 +13,7 @@
 [submodule "workspace"]
 	path = workspace
 	url = https://github.com/UiloOrg/agent-rules-workspace-zh.git
+
+[submodule "security"]
+	path = security
+	url = https://github.com/UiloOrg/agent-rules-security-zh.git
