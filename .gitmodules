@@ -17,3 +17,18 @@
 [submodule "security"]
 	path = security
 	url = https://github.com/UiloOrg/agent-rules-security-zh.git
+
+[submodule "api"]
+	path = api
+	url = https://github.com/UiloOrg/agent-rules-api-zh.git
+	update = none
+
+[submodule "desktop"]
+	path = desktop
+	url = https://github.com/UiloOrg/agent-rules-desktop-zh.git
+	update = none
+
+[submodule "identity"]
+	path = identity
+	url = https://github.com/UiloOrg/agent-rules-identity-zh.git
+	update = none
