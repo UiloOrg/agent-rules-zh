@@ -1,0 +1,11 @@
+{
+  "locale": "zh-CN",
+  "locales": [
+    { "locale": "zh-CN", "repo": "UiloOrg/agent-rules-zh" },
+    { "locale": "en-US", "repo": "UiloOrg/agent-rules", "enabled": false }
+  ],
+  "pathAliases": {
+    "zh-CN": {},
+    "en-US": {}
+  }
+}
